@@ -7,7 +7,7 @@
 1. Beende PhantomBot und öffne das PhantomBot Verzeichnis.
 2. Erstelle ein Backup deiner ```phantombot.db``` und deiner ```botlogin.txt```.
 3. Lade die [5050game.js](https://github.com/PhantomBot/custom-modules/blob/master/5050game/5050game.js) (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/custom.
-4. Lade die [custom-5050game.js]() (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/lang/custom/games.
+4. Lade die [custom-5050game.js](https://github.com/X00LA/PhantomBot-custom-modules-German-Translation/blob/master/5050game/scripts/lang/custom/games/custom-5050game.js) (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/lang/custom/games.
 
 # Befehle
 
