@@ -8,7 +8,7 @@
 2. Erstelle ein Backup deiner ```phantombot.db``` und deiner ```botlogin.txt```.
 3. Lade die [challongeHandler.js](https://github.com/PhantomBot/custom-modules/blob/master/Challonge%20Handler/scripts/handlers/challongeHandler.js) (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/handlers.
 4. Lade die [challongeHandler.js](https://github.com/PhantomBot/custom-modules/blob/master/Challonge%20Handler/scripts/discord/handlers/challongeHandler.js) (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/discord/handlers.
-5. Lade die [handlers-challongeHandler.js]() (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/lang/custom/handlers.
+5. Lade die [handlers-challongeHandler.js](https://github.com/X00LA/PhantomBot-custom-modules-German-Translation/blob/master/ChallongeHandler/scripts/lang/custom/handlers/handlers-challongeHandler.js) (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/lang/custom/handlers.
 6. Erstelle auf [challonge.com](https://challonge.com) einen Account oder logge dich dort ein.
 7. Generiere [hier](https://challonge.com/settings/developer) einen API Schlüssel und gib ihn mit !challongekey -DEIN API SCHLÜSSEL- an den Bot weiter.
 
