@@ -7,7 +7,7 @@
 1. Beende PhantomBot und öffne das PhantomBot Verzeichnis.
 2. Erstelle ein Backup deiner ```phantombot.db``` und deiner ```botlogin.txt```.
 3. Lade die [pokemonSystem.js](https://github.com/PhantomBot/custom-modules/blob/master/Twitch%20Pokemon%20System/scripts/games/pokemonSystem.js) (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/games.
-4. Lade die [game-pokemonSystem.js]() (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/lang/german/games.
+4. Lade die [game-pokemonSystem.js](https://github.com/X00LA/PhantomBot-custom-modules-German-Translation/blob/master/TwitchPokemonSystem/scripts/lang/custom/games/games-pokemonSystem.js) (rechtsklicke den Link und wähle "Ziel speichern unter...") herunter und speichere sie im Verzeichnis ./scripts/lang/german/games.
 
 # Befehle
 
