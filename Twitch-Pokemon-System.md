@@ -22,7 +22,7 @@
 !team                                      - Zeigt dein aktuelles Pokemon-Team.
 !addteam (Pokemon)                         - Fügt den Team das Pokemon hinzu. (Max. 6 Pokemaon pro Team.)
 !battle (BenutzerInnenname) (Pokemon)      - Greift den/die gewählte/n BenutzerIn mit dem ausgewählten Pokemon an.
-!battle (BenutzerInnenname)                - Greift den/die gewählte/n BenutzerIn mit einem zufälligen Pokemon aus                                                                         deinem Team an.
+!battle (BenutzerInnenname)                - Greift den/die gewählte/n BenutzerIn mit einem zufälligen Pokemon aus deinem Team an.
 !boss                                      - Greife einen Boss an, oder generiere einen neuen Boss nachdem der vorherige besiegt wurde.
 !pokefile                                  - Zeigt Informationen zur Menge an Pokemon in deinem Besitz, deinem Süßigkeitenstand und deiner Gewinnstatistik.
 !resetratio                                - Setzt deine Gewinnstatistik zurück.
